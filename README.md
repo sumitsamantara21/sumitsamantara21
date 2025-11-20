@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sumit 👋  
+CSE (AIML Spec., UG’26) | Deep Learning, NLP & NN | Java -  C++ -  DSA | Model Optim. & Scalable AI Sys | Aspiring SDE / ML Eng
 
-<!--
-**sumitsamantara21/sumitsamantara21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔧 Skills  
+- **Languages:** Python, C++, PHP, JavaScript  
+- **Frameworks:** Flask, WordPress  
+- **Areas:** AI/ML, Web Dev, Backend APIs  
 
-Here are some ideas to get you started:
+### 📌 Featured Projects  
+- 🐾 Animal Species Detection (CNN-Based)  
+- 🧠 AIML Projects  
+- 🌐 Web & PHP Projects (More coming soon)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact  
+sumitsamantara21@gmail.com
