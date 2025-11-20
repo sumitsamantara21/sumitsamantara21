@@ -12,4 +12,4 @@ CSE (AIML Spec., UG’26) | Deep Learning, NLP & NN | Java�
 - 🌐 Web & PHP Projects (More coming soon)  
 
 ### 📫 Contact  
-sumitsamantara21@gmail.com
+sumitsamantara2002@gmail.com
